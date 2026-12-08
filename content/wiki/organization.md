@@ -3,7 +3,7 @@ title: "Organization"
 url: "/organization/"
 aliases: ["/Organization/"]
 categories: []
-lastmod: "2022-02-27T20:36:03Z"
+lastmod: "2026-12-08T00:00:00Z"
 ---
 
 This page is for documenting specific solutions considered. See the page [OSArch Supporters](/osarch-supporters/) for some more general links and the more focused discussion [Organizational Structure and Governance of OSArch](https://community.osarch.org/discussion/comment/2394/)
@@ -13,6 +13,10 @@ This page does not represent a consensus among members of OSArch. See the page h
 In February 2022 we formed our first steering committee with members Peter Sande (Forum: [CadGiru](https://community.osarch.org/profile/CadGiru) Wiki: ?), Bruno Postle (Forum: [brunopostle](https://community.osarch.org/profile/brunopostle), Wiki: ?), [Ioannis Christovasilis](/User:Jesusbill/), [Ryan Schultz](/User:Theoryshaw/), [Duncan Lithgow](/User:Duncan/), [Dion Moult](/User:Moult/)
 
 [Minutes from meetings](https://gitlab.com/osarch/OSArch) are kept in gitlab.
+
+In December 2026 that committee was replaced by a participation-based one. See [Steering Committee](/steering-committee/) for how it works now.
+
+{{< subpages >}}
 
 ## Assumptions
 This page makes some assumptions about the goals of OSArch.
