@@ -147,6 +147,7 @@ Geometry scanning and processing relates to the task of laser scanning, as-built
 | {{< wiki-image src="/media/icon-topologic-64x64.png" alt="Icon topologic 64x64.png" mode="inline" >}} | [Topologic](/topologic/) | Topologic is a software modelling library enabling hierarchical and topological representations of architectural spaces, buildings and artefacts through non-manifold topology. | [AGPL-3.0](/agpl-3-0/) |
 |  | [Construction Lines Add-on](https://blenderartists.org/t/construction-lines-add-on-cad/1237928/) | [Blender add-on](/categories/blender-add-on/). Construction Lines Add-on for Blender, is currently under development (July 2020) and enables accurate modeling with a CAD-like workflow (though can be used in any modeling), building models from 2D primitives, setting out geometry with guide points and guidelines. A beta release is imminent. | unknown |
 |  | [ZCAD](/zcad/) | ZCAD is a simple CAD program, written in Lazarus / FPC. It can open DXF2000 files and save it. Also, it has some edition tools. | GPL-3.0 or MPL-2.0 |
+| | [Structural CAD Analyzer (SCA)](https://github.com/serhanapak/pafta_araci) | Open-source desktop tool for identifying column, beam and shear wall candidates and performing preliminary geometric quality checks on structural DWG/DXF drawings. Currently in beta. | [MIT](https://github.com/serhanapak/pafta_araci/blob/main/LICENSE) |
 ## OpenBIM Management
 | Icon | Name | Description | License |
 | --- | --- | --- | --- |
