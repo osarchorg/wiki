@@ -102,7 +102,7 @@ Only people in the top 25 on 23 November 2026 are listed. "Yes (Awesome)" means 
 | Member | Reset | Hourly trial |
 |---|---|---|
 | theoryshaw | Yes (proposer) | Yes (sponsor) |
-| steverugi | *\<ambiguous>* | Yes |
+| steverugi | Yes | Yes |
 | brunopostle | Yes | Yes |
 | duncan | Yes | Yes |
 | falken10vdl | *\<ambiguous>* | Yes |
@@ -113,7 +113,7 @@ Only people in the top 25 on 23 November 2026 are listed. "Yes (Awesome)" means 
 | Jesusbill | Yes | Yes |
 | Massimo | Yes | Yes |
 | walpa | Yes | Yes |
-| **Total** | **9 yes, 0 no** | **12 yes, 0 no** |
+| **Total** | **10 yes, 0 no** | **12 yes, 0 no** |
 
 ## Open questions for the June 2027 review
 
