@@ -264,6 +264,7 @@ Life Cycle Costing and social assessment smoothly integrated in the life cycle m
 |  | [ProjeQtOr](https://www.projeqtor.org/en/) | ProjeQtOr is a collaborative and free open source project management software. It's a tool designed to be a Project Organizer as a Rich Internet Application. Web mode, once installed, you can work from the web browser. | [AGPL-3.0](/agpl-3-0/) |
 |  | [Qex Studio](https://github.com/gorovt/Qex_Studio) | Software with a data base for cost analysis and estimate. | [GPL-3.0](/gpl-3-0/) |
 |  | [SDMed2](https://sourceforge.net/projects/sdmed2/) | Software for project budgeting and valuation of construction. Based on PostgreSQL, Qt and Python. | [GPL-2.0](/gpl-2-0/) |
+|  | [SAM Scheduler](https://samandsain.com/sam-schedule) | Project scheduling for construction: critical path, resources and costs, progress and delay analysis. Projects are kept in a local SQLite file. Opens and saves XER, MSPDI XML, MPX and Excel. Runs on Windows and Apple Silicon Macs, or in the browser. | [GPL-3.0](/gpl-3-0/) |
 ## Facility Management / Domotics
 ### Facility Management
 | Icon | Name | Description | License |
