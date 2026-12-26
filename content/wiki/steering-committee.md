@@ -119,6 +119,9 @@ Only people in the top 25 on 23 November 2026 are listed. "Yes (Awesome)" means 
 
 - Should the measure move from all-time points to a recent window, and widen beyond the forum?
 - Is the top 25 the right size? Are the 7- and 14-day windows right?
+- People rarely object outright, out of courtesy. They suggest an alternative instead, which the rules don't count, so a real reservation can be passed over. In [the proposal on counting the top 25](https://community.osarch.org/thread/3939/p1), a key holder suggested a different approach rather than objecting. Two possible changes:
+  - **Lower the bar for saying no.** Replace "object" with "not as written", without needing to show harm: "not as written, I'd rather it used X". This makes the existing "No, but it would work if…" the normal way to disagree.
+  - **Make answering suggestions mandatory.** Before the window closes, the proposer answers every alternative or reservation raised by someone in the top 25, either by adopting it in a new version or by explaining why not. The result post lists them with the answers.
 
 
 ## History
