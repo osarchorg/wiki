@@ -14,6 +14,9 @@ Information Delivery Specification is an important [OpenBIM](/openbim/) technolo
 
 The Information Delivery Specification standard is in many way a replacement for [MVD - Model View Definitions](/mvd-model-view-definitions/). It is still (2022) a work in progress.
 
+## Tools
+- [IDS-Bolt](https://pabloagudo01.github.io/ids-bolt/) — offline buildingSMART IDS 1.0 validator in the browser (WebAssembly, no upload) and zero-dependency C++17 CLI for IFC2X3/IFC4/IFC4X3. Exports failures with GlobalId/#STEP ID to local CSV, printable HTML, JSON and SARIF 2.1.0. Passes 334/334 official buildingSMART IDS 1.0 test suite (native and WASM); [source](https://github.com/pabloagudo01/ids-bolt).
+
 ## See also
 - [IfcOpenShell](/ifcopenshell/)
 - [OSArch forum discussion](https://community.osarch.org/discussion/647/) on GSoC project implementing an [IDS creator](https://artomczak.pythonanywhere.com/create/)
